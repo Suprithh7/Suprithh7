@@ -8,7 +8,7 @@ S U P R I T H
 </h1>
 
 <p style="font-family: 'Courier New', monospace; color: #8B0000; font-size: 13px; letter-spacing: 6px; margin: 8px 0 20px 0; text-transform: uppercase;">
-SOUL REAPER  ·  DSA  ·  BACKEND SYSTEMS  ·  ESPORTS ATHLETE
+DSA  ·  BACKEND SYSTEMS  ·  ESPORTS ATHLETE
 </p>
 
 <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #8B0000, transparent); width: 60%; margin: 20px auto;"/>
