@@ -1,7 +1,6 @@
 <div align="center">
 
-# Suprith
-### Software Engineer & AI Systems Builder
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20,25,30&height=180&section=header&text=SUPRITH&fontSize=70&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=AIML%20Engineer%20•%20Systems%20%&%20Esports%20Athlete&descSize=18&descAlignY=65" width="100%"/>
 
 <p align="center">
   <a href="https://github.com/Suprithh7"><strong>GitHub</strong></a> &nbsp;&bull;&nbsp; 
@@ -15,7 +14,7 @@
 
 ### Overview
 
-Final-year B.E. student in Artificial Intelligence and Machine Learning at Ramaiah Institute of Technology, Bengaluru. Focused on systems programming, high-performance distributed architecture, low-latency backends, and applied AI/ML systems.
+Final-year B.E. student in Artificial Intelligence and Machine Learning at Ramaiah Institute of Technology, Bengaluru. Passionate about systems programming, high-performance distributed architecture, low-latency backends, and competitive esports.
 
 ---
 
@@ -35,26 +34,14 @@ Final-year B.E. student in Artificial Intelligence and Machine Learning at Ramai
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Suprithh7/Redix">Redix</a></h3>
-      <p>High-performance Redis-compatible in-memory database engineered from scratch in modern C++, featuring custom TCP networking, RESP protocol parser, concurrent request handling, TTL expiration, and persistence.</p>
-      <p><b>Stack:</b> C++ • Systems • Networking</p>
+      <h3><a href="https://github.com/Suprithh7/Aerotwin">Aerotwin</a></h3>
+      <p>Advanced digital twin and simulation system engineered for high-precision aerodynamic analysis and real-time telemetry processing.</p>
+      <p><b>Stack:</b> TypeScript • Simulation • Real-time</p>
     </td>
     <td width="50%" valign="top">
-      <h3><a href="https://github.com/Suprithh7/Conduit---LLM-Router">Conduit LLM Router</a></h3>
-      <p>Self-hosted LLM gateway for multi-provider routing, semantic caching, and automatic failover — built with circuit breakers, per-tenant budgets, and continuous evaluation harnesses.</p>
-      <p><b>Stack:</b> Python • LLMs • Distributed Systems</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Suprithh7/InfraEye">InfraEye</a></h3>
-      <p>Multi-modal AI system integrating mobile computer vision, satellite remote sensing, and gradient-boosted risk prediction for municipal inspection prioritization in informal urban settlements.</p>
-      <p><b>Stack:</b> TypeScript • Computer Vision • AI</p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Suprithh7/TraceRoot">TraceRoot</a></h3>
-      <p>AI Financial Copilot designed to analyze business metrics, predict cashflow trajectories, and surface actionable financial intelligence in real time.</p>
-      <p><b>Stack:</b> JavaScript • Full-Stack • Analytics</p>
+      <h3><a href="https://github.com/Suprithh7/Monetra">Monetra</a></h3>
+      <p>High-performance financial transaction engine and liquidity ledger built for ultra-low latency, robust state management, and real-time auditing.</p>
+      <p><b>Stack:</b> JavaScript • Backend • Systems</p>
     </td>
   </tr>
 </table>
