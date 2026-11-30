@@ -2,14 +2,6 @@
 
 <br/>
 
-<pre style="font-family: 'Courier New', monospace; color: #8B0000; font-size: 14px; line-height: 1.2; white-space: pre; margin: 0;">
-███████╗████████╗██████╗ ██████╗  █████╗ ███╗   ███╗
-██╔════╝╚══██╔══╝██╔══██╗██╔══██╗██╔══██╗████╗ ████║
-███████╗   ██║   ██████╔╝██████╔╝███████║██╔████╔██║
-╚════██║   ██║   ██╔═══╝ ██╔══██╗██╔══██║██║╚██╔╝██║
-███████║   ██║   ██║     ██║  ██║██║  ██║██║ ╚═╝ ██║
-╚══════╝   ╚═╝   ╚═╝     ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝
-</pre>
 
 <h1 style="font-family: 'Georgia', serif; color: #8B0000; font-size: 48px; font-weight: bold; margin: 10px 0 0 0; letter-spacing: 8px; text-shadow: 0 0 20px #8B0000, 0 0 40px #8B0000;">
 S U P R I T H
