@@ -16,7 +16,7 @@ S U P R I T H
 </h1>
 
 <p style="font-family: 'Courier New', monospace; color: #8B0000; font-size: 13px; letter-spacing: 6px; margin: 8px 0 20px 0; text-transform: uppercase;">
-死神  ·  DSA  ·  BACKEND SYSTEMS  ·  ESPORTS ATHLETE
+SOUL REAPER  ·  DSA  ·  BACKEND SYSTEMS  ·  ESPORTS ATHLETE
 </p>
 
 <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #8B0000, transparent); width: 60%; margin: 20px auto;"/>
@@ -33,7 +33,7 @@ S U P R I T H
 
 ---
 
-### 【 概要 】 OVERVIEW
+### OVERVIEW
 
 <blockquote style="border-left: 3px solid #8B0000; padding-left: 16px; margin: 16px 0; color: #CCCCCC; font-style: italic; font-family: Georgia, serif;">
 Final-year B.E. student at <strong>Ramaiah Institute of Technology, Bengaluru</strong>.<br/>
@@ -42,7 +42,7 @@ Focused on <strong>Data Structures & Algorithms</strong> and <strong>Backend Sys
 
 ---
 
-### 【 霊圧 】 CORE STACK
+### CORE STACK
 
 <table style="width: 100%; border-collapse: collapse; margin: 16px 0;">
 <tr style="border-bottom: 1px solid #8B0000;">
@@ -65,7 +65,7 @@ Focused on <strong>Data Structures & Algorithms</strong> and <strong>Backend Sys
 
 ---
 
-### 【 斬魄刀 】 FEATURED PROJECTS
+### FEATURED PROJECTS
 
 <div style="display: flex; gap: 24px; flex-wrap: wrap; justify-content: center; margin: 24px 0;">
 
@@ -107,7 +107,7 @@ High-performance financial transaction engine and liquidity ledger built for ult
 
 ---
 
-### 【 統計 】 ANALYTICS
+### ANALYTICS
 
 <div align="center" style="margin: 24px 0;">
 
@@ -127,12 +127,11 @@ High-performance financial transaction engine and liquidity ledger built for ult
 <hr style="border: none; height: 2px; background: linear-gradient(90deg, transparent, #8B0000, transparent); width: 40%; margin: 20px auto;"/>
 
 <pre style="font-family: 'Courier New', monospace; color: #8B0000; font-size: 12px; line-height: 1.2; white-space: pre; margin: 16px 0;">
-卍 解
 B A N K A I
 </pre>
 
 <p style="font-family: 'Courier New', monospace; color: #8B0000; font-size: 11px; letter-spacing: 4px; margin: 0; text-transform: uppercase;">
-千年血戦篇  ·  TYBW
+THOUSAND-YEAR BLOOD WAR  ·  TYBW
 </p>
 
 </div>
