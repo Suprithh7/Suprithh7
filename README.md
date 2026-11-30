@@ -1,249 +1,69 @@
-<!-- ═══════════════════════════════════════════════════════════════
-     SUPRITHH7 — GitHub Profile README
-     Theme: Premium Dark · Recruiter Edition
-     Focus: DSA · System Design · Backend Systems
-     ═══════════════════════════════════════════════════════════════ -->
-
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a0e1a,100:000000&height=120&section=header&text=&animation=fadeIn" width="100%"/>
+# Suprith
+### Software Engineer & AI Systems Builder
 
-```
- ░██████╗██╗░░░██╗██████╗░██████╗░██╗████████╗██╗░░██╗
- ██╔════╝██║░░░██║██╔══██╗██╔══██╗██║╚══██╔══╝██║░░██║
- ╚█████╗░██║░░░██║██████╔╝██████╔╝██║░░░██║░░░███████║
- ░╚═══██╗██║░░░██║██╔═══╝░██╔══██╗██║░░░██║░░░██╔══██║
- ██████╔╝╚██████╔╝██║░░░░░██║░░██║██║░░░██║░░░██║░░██║
- ╚═════╝░░╚═════╝░╚═╝░░░░░╚═╝░░╚═╝╚═╝░░░╚═╝░░░╚═╝░░╚═╝
-```
+<p align="center">
+  <a href="https://github.com/Suprithh7"><strong>GitHub</strong></a> &nbsp;&bull;&nbsp; 
+  <a href="https://www.linkedin.com/in/suprithh7"><strong>LinkedIn</strong></a> &nbsp;&bull;&nbsp; 
+  <a href="https://x.com/suprithcodes7_"><strong>X / Twitter</strong></a>
+</p>
 
 </div>
 
-<br/>
+---
 
-<div align="center">
+### Overview
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=500&size=14&duration=3000&pause=1500&color=00E5FF&center=true&vCenter=true&multiline=false&width=750&lines=%5B+DSA+·+System+Design+·+Backend+Systems+%5D;%5B+C%2B%2B+·+Python+·+JavaScript+%5D;%5B+MSRIT+Bengaluru+·+B.E.+AIML+·+Class+of+2028+%5D;%5B+open+to+SWE+internships+%5D)](https://git.io/typing-svg)
+Final-year B.E. student in Artificial Intelligence and Machine Learning at Ramaiah Institute of Technology, Bengaluru. Focused on systems programming, high-performance distributed architecture, low-latency backends, and applied AI/ML systems.
 
-</div>
+---
 
-<br/>
+### Core Stack
 
-<div align="center">
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `C++` &nbsp;•&nbsp; `TypeScript` &nbsp;•&nbsp; `Python` &nbsp;•&nbsp; `JavaScript` &nbsp;•&nbsp; `C` |
+| **Systems & Backend** | `Node.js` &nbsp;•&nbsp; `Express` &nbsp;•&nbsp; `REST APIs` &nbsp;•&nbsp; `FastAPI` &nbsp;•&nbsp; `Concurrency` |
+| **AI & ML** | `PyTorch` &nbsp;•&nbsp; `LLM Routers` &nbsp;•&nbsp; `Computer Vision` &nbsp;•&nbsp; `RAG` &nbsp;•&nbsp; `Scikit-Learn` |
+| **Infrastructure & Tools** | `Git` &nbsp;•&nbsp; `Linux` &nbsp;•&nbsp; `Docker` &nbsp;•&nbsp; `PostgreSQL` &nbsp;•&nbsp; `Redis` |
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=00E5FF)](https://www.linkedin.com/in/suprithh7)&nbsp;
-[![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=00E5FF)](https://github.com/Suprithh7)&nbsp;
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=00E5FF)](https://x.com/suprithcodes7_)
+---
 
-</div>
+### Featured Projects
 
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br/>
-
-
-<td width="50%" valign="top">
-
-</td>
-</tr>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Suprithh7/Redix">Redix</a></h3>
+      <p>High-performance Redis-compatible in-memory database engineered from scratch in modern C++, featuring custom TCP networking, RESP protocol parser, concurrent request handling, TTL expiration, and persistence.</p>
+      <p><b>Stack:</b> C++ • Systems • Networking</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Suprithh7/Conduit---LLM-Router">Conduit LLM Router</a></h3>
+      <p>Self-hosted LLM gateway for multi-provider routing, semantic caching, and automatic failover — built with circuit breakers, per-tenant budgets, and continuous evaluation harnesses.</p>
+      <p><b>Stack:</b> Python • LLMs • Distributed Systems</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Suprithh7/InfraEye">InfraEye</a></h3>
+      <p>Multi-modal AI system integrating mobile computer vision, satellite remote sensing, and gradient-boosted risk prediction for municipal inspection prioritization in informal urban settlements.</p>
+      <p><b>Stack:</b> TypeScript • Computer Vision • AI</p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Suprithh7/TraceRoot">TraceRoot</a></h3>
+      <p>AI Financial Copilot designed to analyze business metrics, predict cashflow trajectories, and surface actionable financial intelligence in real time.</p>
+      <p><b>Stack:</b> JavaScript • Full-Stack • Analytics</p>
+    </td>
+  </tr>
 </table>
 
-<br/>
+---
 
-> &nbsp;⚡ &nbsp;I care about backend systems done properly — clean APIs, sound data models, and algorithms chosen on purpose.
-> &nbsp;I think in **data structures first**, then system design, then product.
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br/>
-
-## &nbsp;`// FOCUS`
-
-<table border="0" width="100%">
-<tr>
-<td width="33%" valign="top" align="center">
-
-**`DSA`**
-
-Problem solving in **C++**, working through Striver's A2Z sheet pattern by pattern. Competitive programming on Codeforces.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-**`SYSTEM DESIGN`**
-
-Learning HLD and LLD from first principles: caching, sharding, replication, queues, rate limiting, and the tradeoffs between them.
-
-</td>
-<td width="33%" valign="top" align="center">
-
-**`BACKEND SYSTEMS`**
-
-Async REST APIs, relational data modelling, caching layers, concurrency, and test-driven delivery in **Python** and **JavaScript**.
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br/>
-
-## &nbsp;`// PROJECTS`
-
-<br/>
-
-<details open>
-<summary>&nbsp;<b>🔵 &nbsp;CivicLens</b> &nbsp;·&nbsp; <code>Backend · Async API · Retrieval</code></summary>
-<br/>
-
-> Platform that makes government policy searchable and explainable. Built a **FastAPI async backend** covering the full policy lifecycle: upload, snapshot-on-write versioning, soft delete, and audit trails. Added a retrieval pipeline (FAISS vector search) with TTL caching and a deterministic eligibility rule engine. **210+ tests**, structured logging middleware, Alembic migrations.
-
-<br/>
-
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=00E5FF)
-![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=00E5FF)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=00E5FF)
-
-&nbsp;[→ View Repository](https://github.com/Suprithh7/CivicLens)
-
-</details>
-
-<br/>
-
-<details open>
-<summary>&nbsp;<b>🟣 &nbsp;Conduit</b> &nbsp;·&nbsp; <code>Backend Infrastructure · In Progress 🚧</code></summary>
-<br/>
-
-> A self-hosted LLM gateway that sits between applications and multiple model providers. Being built around the problems real backends face: request routing, automatic failover with circuit breakers, response caching, Redis-backed rate limiting, per-key budgets, and load-tested latency numbers.
-
-<br/>
-
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=00E5FF)
-![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=00E5FF)
-![Redis](https://img.shields.io/badge/Redis-000000?style=flat-square&logo=redis&logoColor=00E5FF)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=00E5FF)
-
-</details>
-
-<br/>
-
-<details open>
-<summary>&nbsp;<b>🟢 &nbsp;HeteroSteal Lite</b> &nbsp;·&nbsp; <code>C++ · Concurrency · Research Paper in Progress</code></summary>
-<br/>
-
-> A C++ work-stealing benchmark studying scheduler behaviour across compute-bound, callback-like, and mixed workloads. Co-authoring an IEEE-style conference paper on the results.
-
-<br/>
-
-![C++](https://img.shields.io/badge/C++-000000?style=flat-square&logo=cplusplus&logoColor=00E5FF)
-
-</details>
-
-<br/>
-
-<details open>
-<summary>&nbsp;<b>🔴 &nbsp;InfraEye</b> &nbsp;·&nbsp; <code>Google Solution Challenge · Data Pipeline · Real-time Sync</code></summary>
-<br/>
-
-> **Google Solution Challenge** entry: a system that prioritises municipal infrastructure risk in informal urban settlements. Designed the data pipeline that merges field and remote-sensing inputs, with a **Firebase backend** syncing field data in real time.
-
-<br/>
-
-![Python](https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=00E5FF)
-![Firebase](https://img.shields.io/badge/Firebase-000000?style=flat-square&logo=firebase&logoColor=00E5FF)
-
-&nbsp;[→ View Repository](https://github.com/Suprithh7/InfraEye)
-
-</details>
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br/>
-
-## &nbsp;`// STACK`
+### GitHub Analytics
 
 <div align="center">
-
-<br/>
-
-**`LANGUAGES`**
-
-![C++](https://img.shields.io/badge/C++-000000?style=for-the-badge&logo=cplusplus&logoColor=00E5FF)
-![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00E5FF)
-![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=for-the-badge&logo=javascript&logoColor=00E5FF)
-
-<br/>
-
-**`BACKEND`**
-
-![FastAPI](https://img.shields.io/badge/FastAPI-000000?style=for-the-badge&logo=fastapi&logoColor=00E5FF)
-![Node.js](https://img.shields.io/badge/Node.js-000000?style=for-the-badge&logo=nodedotjs&logoColor=00E5FF)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=00E5FF)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-000000?style=for-the-badge&logo=postgresql&logoColor=00E5FF)
-![Redis](https://img.shields.io/badge/Redis-000000?style=for-the-badge&logo=redis&logoColor=00E5FF)
-
-<br/>
-
-**`TOOLING`**
-
-![Docker](https://img.shields.io/badge/Docker-000000?style=for-the-badge&logo=docker&logoColor=00E5FF)
-![Linux](https://img.shields.io/badge/Linux-000000?style=for-the-badge&logo=linux&logoColor=00E5FF)
-![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=00E5FF)
-
-</div>
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br/>
-
-## &nbsp;`// STATS`
-
-<div align="center">
-
-<br/>
-
-<img src="https://github-readme-stats.vercel.app/api?username=Suprithh7&show_icons=true&bg_color=000000&title_color=00E5FF&text_color=8892a4&icon_color=00E5FF&border_color=00E5FF30&hide_border=false&count_private=true&rank_icon=github&ring_color=00E5FF" height="175"/>
-&nbsp;&nbsp;
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suprithh7&layout=compact&bg_color=000000&title_color=00E5FF&text_color=8892a4&border_color=00E5FF30&hide_border=false&langs_count=6" height="175"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=Suprithh7&background=000000&border=00E5FF30&ring=00E5FF&fire=00bcd4&currStreakLabel=00E5FF&sideLabels=8892a4&dates=3d5166&stroke=00E5FF15&currStreakNum=00E5FF&sideNums=8892a4" height="175"/>
-
-<!-- Optional: uncomment and add your LeetCode username for a DSA stats card
-<br/><br/>
-<img src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=Share%20Tech%20Mono&ext=heatmap" width="600"/>
--->
-
-</div>
-
-<br/>
-
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%">
-
-<br/>
-
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:0a0e1a,100:000000&height=100&section=footer&animation=fadeIn" width="100%"/>
-
-```
-  ╔════════════════════════════════════════════════════════════╗
-  ║    dsa-first  ·  systems-minded  ·  always shipping       ║
-  ╚════════════════════════════════════════════════════════════╝
-```
-
-![Profile Views](https://komarev.com/ghpvc/?username=Suprithh7&color=00E5FF&style=flat-square&label=PROFILE+VIEWS)
-
+  <img src="https://github-readme-stats.vercel.app/api?username=Suprithh7&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true&count_private=true&title_color=24292e&icon_color=0366d6&text_color=586069&bg_color=00000000" alt="GitHub Stats" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Suprithh7&layout=compact&theme=transparent&hide_border=true&title_color=24292e&text_color=586069&bg_color=00000000" alt="Top Languages" width="48%" />
 </div>
